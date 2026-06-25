@@ -1,0 +1,29 @@
+[
+    {
+        "nombre": "Muzzarella",
+        "precio_base": 8.5,
+        "ingredientes": [
+            "Salsa",
+            "Muzzarella",
+            "Aceitunas"
+        ]
+    },
+    {
+        "nombre": "Pepperoni",
+        "precio_base": 10.0,
+        "ingredientes": [
+            "Salsa",
+            "Muzzarella",
+            "Pepperoni"
+        ]
+    },
+    {
+        "nombre": "Vegetariana",
+        "precio_base": 9.5,
+        "ingredientes": [
+            "Salsa",
+            "Muzzarella",
+            "Pimientos"
+        ]
+    }
+]
